@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0a0b;
+  --bg-secondary: #121316;
+  --surface: #17191d;
+  --line: #242830;
+  --text: #f5f7fa;
+  --text-secondary: #b7bdc7;
+  --text-muted: #7e8794;
+  --lime: #c7ff4d;
+  --blue: #5ca9ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(199, 255, 77, 0.08), transparent 28%),
+    radial-gradient(circle at top right, rgba(92, 169, 255, 0.08), transparent 26%),
+    var(--bg);
+  color: var(--text);
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  transition:
+    border-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+::selection {
+  background: var(--lime);
+  color: #000;
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10;
+  }
+
+  .section-space {
+    @apply py-20 lg:py-28;
+  }
+
+  .panel {
+    @apply rounded-[32px] border border-white/10 bg-[#121316];
+  }
+
+  .card {
+    @apply rounded-[28px] border border-white/10 bg-white/5;
+  }
+
+  .eyebrow {
+    @apply inline-flex rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.26em] text-brand-lime;
+  }
+
+  .input {
+    @apply w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none placeholder:text-zinc-500 focus:border-brand-lime/40 focus:bg-white/10;
+  }
+
+  .nav-link {
+    @apply text-sm text-zinc-300 hover:text-white;
+  }
+
+  .soft-grid {
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}

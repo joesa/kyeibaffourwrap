@@ -1,0 +1,44 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0C10"/>
+      <stop offset="1" stop-color="#171A1F"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 150) rotate(20) scale(500 280)">
+      <stop stop-color="#C7FF4D" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#C7FF4D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1240 700) rotate(-18) scale(420 240)">
+      <stop stop-color="#5CA9FF" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#5CA9FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="car" x1="430" y1="520" x2="1180" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6EEF8"/>
+      <stop offset="1" stop-color="#7D8796"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1600" height="900" fill="url(#glow1)"/>
+  <rect x="0" y="0" width="1600" height="900" fill="url(#glow2)"/>
+  <g opacity="0.18">
+    <line x1="0" y1="0" x2="0" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="80" y1="0" x2="80" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="160" y1="0" x2="160" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="240" y1="0" x2="240" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="320" y1="0" x2="320" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="400" y1="0" x2="400" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="480" y1="0" x2="480" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="560" y1="0" x2="560" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="640" y1="0" x2="640" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="720" y1="0" x2="720" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="800" y1="0" x2="800" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="880" y1="0" x2="880" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="960" y1="0" x2="960" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="1040" y1="0" x2="1040" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="1120" y1="0" x2="1120" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="1200" y1="0" x2="1200" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="1280" y1="0" x2="1280" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="1360" y1="0" x2="1360" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="1440" y1="0" x2="1440" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="1520" y1="0" x2="1520" y2="900" stroke="white" stroke-opacity="0.22"/><line x1="1600" y1="0" x2="1600" y2="900" stroke="white" stroke-opacity="0.22"/>
+    <line x1="0" y1="0" x2="1600" y2="0" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="80" x2="1600" y2="80" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="160" x2="1600" y2="160" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="240" x2="1600" y2="240" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="320" x2="1600" y2="320" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="400" x2="1600" y2="400" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="480" x2="1600" y2="480" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="560" x2="1600" y2="560" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="640" x2="1600" y2="640" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="720" x2="1600" y2="720" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="800" x2="1600" y2="800" stroke="white" stroke-opacity="0.18"/><line x1="0" y1="880" x2="1600" y2="880" stroke="white" stroke-opacity="0.18"/>
+  </g>
+  <path d="M390 590H1210" stroke="white" stroke-opacity="0.08" stroke-width="3"/>
+  <g filter="url(#shadow)">
+    <path d="M476 557C514 505 584 468 670 458L900 432C985 423 1071 454 1136 520L1190 575H1240C1260 575 1276 591 1276 611V624H1154C1146 589 1114 564 1076 564C1038 564 1006 589 998 624H670C662 589 630 564 592 564C554 564 522 589 514 624H412V598C412 581 426 567 443 565L476 557Z" fill="url(#car)"/>
+    <path d="M660 458L900 432C969 425 1034 447 1087 494H736C697 494 665 482 647 463L660 458Z" fill="white" fill-opacity="0.18"/>
+    <circle cx="592" cy="626" r="48" fill="#0B0C10"/>
+    <circle cx="592" cy="626" r="29" fill="#3B4350"/>
+    <circle cx="1076" cy="626" r="48" fill="#0B0C10"/>
+    <circle cx="1076" cy="626" r="29" fill="#3B4350"/>
+    <rect x="1085" y="516" width="122" height="18" rx="9" fill="#C7FF4D" fill-opacity="0.85"/>
+    <rect x="490" y="520" width="130" height="16" rx="8" fill="white" fill-opacity="0.18"/>
+  </g>
+  <text x="110" y="140" fill="white" fill-opacity="0.95" font-family="Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="8">COLOR CHANGE</text>
+  <defs>
+    <filter id="shadow" x="352" y="392" width="980" height="296" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="30" flood-color="black" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+</svg>

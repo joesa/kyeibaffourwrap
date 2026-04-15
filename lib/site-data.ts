@@ -179,22 +179,27 @@ export const faqs = [
 
 export const processSteps = [
   {
+    icon: "car",
     title: "Consultation",
     text: "We review your vehicle, goals, finish preferences, and project scope.",
   },
   {
+    icon: "palette",
     title: "Color & Design",
     text: "Choose from premium films, custom accents, and business branding layouts.",
   },
   {
+    icon: "shield",
     title: "Prep & Inspection",
     text: "The vehicle is washed, decontaminated, and inspected before installation begins.",
   },
   {
+    icon: "layers",
     title: "Precision Install",
     text: "Edges, recesses, and panel transitions are wrapped with clean detail-first techniques.",
   },
   {
+    icon: "badge",
     title: "Detail & Delivery",
     text: "Final finishing, walkthrough, and aftercare guidance before pickup.",
   },
